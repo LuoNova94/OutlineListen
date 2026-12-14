@@ -1,0 +1,5 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": { "modules": ["OutlineNativeModule"] },
+  "android": { "modules": ["expo.modules.outlinenative.OutlineNativeModule"] }
+}

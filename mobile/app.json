@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "翻页听",
+    "slug": "outline-listen",
+    "scheme": "outlinelisten-dev",
+    "icon": "./assets/app-icon.png",
+    "version": "0.1.0",
+    "ios": {
+      "bundleIdentifier": "org.example.outlinelisten",
+      "buildNumber": "32",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio",
+          "processing"
+        ],
+        "CFBundleDevelopmentRegion": "zh-Hans",
+        "CFBundleLocalizations": ["zh-Hans"]
+      }
+    },
+    "android": {
+      "package": "org.example.outlinelisten",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
